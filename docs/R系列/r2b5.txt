@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl in the dark coat lifts the paper lantern slightly; the lantern sways and its warm glow flickers; the traffic light in the background turns from red to green; she blinks and looks toward the camera; the camera pushes in slowly. Keep her face, hair, clothing and the AFTERMAGE frame unchanged.
+overall_soundscape: City street ambience, quiet wind, faint traffic hum.
+non_diegetic_music: N/A

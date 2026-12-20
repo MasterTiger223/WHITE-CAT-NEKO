@@ -1,0 +1,9 @@
+[0:v]trim=end_frame=60,setpts=PTS-STARTPTS[v0];[0:a]atrim=end=2.5,asetpts=PTS-STARTPTS[a0];
+[1:v]trim=end_frame=60,setpts=PTS-STARTPTS[v1];[1:a]atrim=end=2.5,asetpts=PTS-STARTPTS[a1];
+[2:v]trim=end_frame=84,setpts=PTS-STARTPTS[v2];[2:a]atrim=end=3.5,asetpts=PTS-STARTPTS[a2];
+[3:v]trim=end_frame=84,setpts=PTS-STARTPTS[v3];[3:a]atrim=end=3.5,asetpts=PTS-STARTPTS[a3];
+[4:v]trim=end_frame=96,setpts=PTS-STARTPTS[v4];[4:a]atrim=end=4,asetpts=PTS-STARTPTS[a4];
+[5:v]trim=end_frame=96,setpts=PTS-STARTPTS[v5];[5:a]atrim=end=4,asetpts=PTS-STARTPTS[a5];
+[6:v]trim=end_frame=120,setpts=PTS-STARTPTS[v6];[6:a]atrim=end=5,asetpts=PTS-STARTPTS[a6];
+[7:v]trim=end_frame=120,setpts=PTS-STARTPTS[v7];[7:a]atrim=end=5,asetpts=PTS-STARTPTS[a7];
+[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7]concat=n=8:v=1:a=1[v][a]

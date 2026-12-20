@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl sprints toward the camera; her hair and jacket flap with the run; the huge red WHITE letters behind her slide slightly and ripple; the camera pushes in fast to keep up. Keep her face, hair, clothing and the title letters sharp.
+overall_soundscape: Quick footsteps, rushing wind, low heartbeat thump.
+non_diegetic_music: N/A

@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl in the dark jacket sprints toward the camera; the huge purple NEKO letters behind her pulse and slide; her jacket flutters; the camera pushes in fast to keep up. Keep her face, hair, clothing and the title letters sharp.
+overall_soundscape: Quick footsteps, rushing wind, low heartbeat thump.
+non_diegetic_music: N/A

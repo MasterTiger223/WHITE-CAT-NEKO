@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl in the white shirt stands still, then slowly turns her head toward the camera; her hair sways gently; the NEKO title stays sharp and unchanged; a very slow camera push-in. Keep her face, hair, clothing and the title layout unchanged.
+overall_soundscape: Quiet room tone, soft air.
+non_diegetic_music: N/A

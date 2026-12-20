@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl in the white dress turns her head to look back at the camera; the wind blows her long hair; inside her hair the sunset sea shimmers and the sailboat slowly sails forward; small sailboat drawings at the bottom sway; the camera pushes in slowly. Keep her face, hair, dress and the AFTERMAGE frame unchanged.
+overall_soundscape: Gentle sea waves, soft wind, distant gulls.
+non_diegetic_music: N/A

@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl stands still on a clean white background; her hair and shirt hem sway gently in a light breeze; she blinks slowly and shifts her gaze slightly; the WHITE CAT title block stays sharp and unchanged; a very slow camera push-in. Keep her face, hair, clothing and the title layout unchanged.
+overall_soundscape: Quiet room tone, soft air, faint paper rustle.
+non_diegetic_music: N/A

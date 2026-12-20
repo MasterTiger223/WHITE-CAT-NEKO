@@ -1,0 +1,3 @@
+integrated_multimodal_description: [Shot 1] The cat-eared girl holding the daisy bouquet smiles, the flowers sway slightly in the breeze, the red tram in the background starts rolling toward the camera; she turns her head a little and the camera pushes in slowly. Keep her face, hair, clothing and the AFTERMAGE frame unchanged.
+overall_soundscape: Tram bell, gentle street ambience, soft wind.
+non_diegetic_music: N/A
